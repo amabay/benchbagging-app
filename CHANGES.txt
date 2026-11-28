@@ -1,0 +1,17 @@
+BENCHBAGGING STAND-IN FILES – v1.0 – 28 Nov 2026 12:40 – made by Claude
+
+What this is:
+A small stand-in page for GitHub Pages so PWABuilder can read Benchbagging's app files
+(kdpbros.com is blocked to PWABuilder by the host's StackProtect security check).
+It is NOT the Benchbagging app and does not change Benchbagging v94 in any way.
+
+What is in it:
+1. index.html   – plain page: icon, "Benchbagging app files", button to https://kdpbros.com/testpad/
+2. manifest.json – exact copy of v94's app details file (name, colours, icons, full screen)
+3. assets/icons/ – exact copies of v94's icon-192.png, icon-512.png, icon-maskable-512.png
+4. sw.js        – tiny helper file so PWABuilder sees a working service worker
+
+Checks run before sharing:
+- manifest.json is valid JSON and matches v94's file exactly
+- sw.js and the script in index.html parse with no errors
+- all 3 icon files match v94 byte for byte and their sizes match the manifest
